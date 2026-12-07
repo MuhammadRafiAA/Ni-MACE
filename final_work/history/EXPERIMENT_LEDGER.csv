@@ -1,0 +1,6 @@
+experiment_id,source,status,dataset_split,architecture,training_parameters,checkpoint,validation_metrics,test_metrics,outcome
+HIST-EXPLORATION,notebook cells 1-62/105,historical,partial MPtrj,UNVERIFIED,UNVERIFIED,none,UNVERIFIED,UNVERIFIED,exploration/interrupted
+HIST-DRY-36,notebook cells 63-99,historical,36 subset 28/4/4,UNVERIFIED,seed 42; dry runs,none,UNVERIFIED,UNVERIFIED,incomplete
+HIST-BASELINE-67-14-15,cell 140 and traceability,historical,67/14/15,32x0e,lr .01; batch 2; force weight 100; 50 epochs; CPU; float64,epoch-44.pt,UNVERIFIED,276.7/80.1 test as recorded,historical baseline
+HIST-GROUP-V2-123,cell 151 and archived logs,historical,53/7/36,32x0e+32x1o+32x2e+32x3o,lr .01; batch 2; force weight 100; seed 123; 50 epochs; CPU; float64,epoch-1.pt,190.3 meV/atom; force degenerate,354.1 meV/atom; 572.6 meV/A,completed but selection rationale unresolved
+NEW-GATE-20261207,this execution,blocked,no defensible new split,not run,none,not applicable,not applicable,training correctly withheld

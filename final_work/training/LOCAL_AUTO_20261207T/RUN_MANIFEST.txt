@@ -1,0 +1,13 @@
+﻿run_id=LOCAL_AUTO_20261207T
+hardware=CPU (torch 2.14.1+cpu; CUDA unavailable)
+training_gate=USER-AUTHORIZED LIMITED EXPERIMENT; validation diagnostic only
+train_file=data/training_v2/Ni_train.extxyz
+valid_file=data/training_v2/Ni_valid.extxyz
+test_file=NOT USED DURING TRAINING
+smoke_exit_code=1
+smoke_retry_exit_code=0
+full_training_exit_code=0
+historical_test_evaluation_exit_code=0
+demonstrator_exit_code=0
+test_energy_rmse_meV_atom=159.758615
+test_force_rmse_meV_A=573.367850

@@ -1,0 +1,27 @@
+{
+  "artifact": "C:\\Users\\Asus\\Downloads\\MPtrj_dataset-20261206T215404Z-1-002.zip",
+  "size_bytes": 17472,
+  "sha256": "6aefa66583de77b1e8ee1da82296669bd67d17d467246ced6bc32beeac80809e",
+  "members": [
+    {
+      "name": "MPtrj_dataset/training_v2/Ni_valid.extxyz",
+      "size_bytes": 2257,
+      "parse_errors": [
+        "cannot use a bytes pattern on a string-like object"
+      ]
+    },
+    {
+      "name": "MPtrj_dataset/Ni_96_classified.csv",
+      "size_bytes": 23547
+    },
+    {
+      "name": "MPtrj_dataset/training_v2/Ni_test.extxyz",
+      "size_bytes": 23867,
+      "parse_errors": [
+        "cannot use a bytes pattern on a string-like object"
+      ]
+    }
+  ],
+  "ni_records": [],
+  "checked_utc": "2026-12-07T02:51:31Z"
+}

@@ -1,0 +1,23 @@
+# Local Python environments and interpreter caches
+.venv/
+**/__pycache__/
+.pytest_cache/
+
+# Re-creatable local/editor/OS files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Credentials and local secrets (never commit these)
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+
+# Git metadata is managed by Git; this rule prevents nested repositories.
+**/.git/
+lfs/

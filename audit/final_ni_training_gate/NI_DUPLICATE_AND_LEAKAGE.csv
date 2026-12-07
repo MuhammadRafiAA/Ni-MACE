@@ -1,0 +1,9 @@
+category,count,details
+JSON_ZIP_EXACT_MATCHES,104,96 JSON and 96 ZIP source views matched geometrically
+DISCOVERED_EXACT_PAIR_ROWS,112,Pair rows include source-view duplicates
+HISTORICAL_LEAKAGE_PAIR_ROWS,208,Historical train/validation/test used only for leakage detection
+TRAIN_LEAKAGE_ROWS,118,Candidate source views matching historical train
+VALIDATION_LEAKAGE_ROWS,18,Candidate source views matching historical validation
+TEST_LEAKAGE_ROWS,72,Candidate source views matching historical test; comparison-only
+INDEPENDENT_GROUPS_APPROVED,0,No candidate group cleared
+FUTURE_VALIDATION_ELIGIBLE,0,No provenance-certified independent slab group

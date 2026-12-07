@@ -1,0 +1,23 @@
+{
+  "artifact": "C:\\Users\\Asus\\Downloads\\MPtrj_dataset-20261206T215404Z-1-004.zip",
+  "size_bytes": 14860,
+  "sha256": "107c7551112d0435dc443aea08777a449a728163a950a21f327383b43defa617",
+  "members": [
+    {
+      "name": "MPtrj_dataset/Ni_test.extxyz",
+      "size_bytes": 9051,
+      "parse_errors": [
+        "cannot use a bytes pattern on a string-like object"
+      ]
+    },
+    {
+      "name": "MPtrj_dataset/Ni_train.extxyz",
+      "size_bytes": 38856,
+      "parse_errors": [
+        "cannot use a bytes pattern on a string-like object"
+      ]
+    }
+  ],
+  "ni_records": [],
+  "checked_utc": "2026-12-07T02:51:31Z"
+}

@@ -1,0 +1,8 @@
+{
+  "model": "C:\\Users\\Asus\\Documents\\Default Project\\artifacts\\Ni_bulk_slab_group_v2.model",
+  "test_configurations": 36,
+  "metrics_csv": "C:\\Users\\Asus\\Documents\\Default Project\\outputs\\test_metrics.csv",
+  "visualization_html": "C:\\Users\\Asus\\Documents\\Default Project\\outputs\\force_comparison_mp-1014111-0-13.html",
+  "selected_config_id": "mp-1014111-0-13",
+  "vector_scale_A_per_eV_A": 0.18
+}

@@ -1,0 +1,7 @@
+run,dataset,train,validation,test,grouping,checkpoint,evaluated_model,source_or_result
+exploratory_samples,MPtrj samples / partial JSON,unknown,unknown,unknown,none,none,Cells 4-62; Cell 105 interrupted,Exploration only
+ni_mace_test_dry_run,36-config Ni subset,28,4,4,random seed 42,none,Cell 79 (dry_run),No trained model verified
+ni_mace_test_ref_dry_run,36-config Ni subset with REF_* labels,28,4,4,random seed 42,none,Cell 88 (dry_run),No trained model verified
+Ni_bulk_slab_baseline_run-123,root Ni_train/Ni_valid/Ni_test.extxyz,67,14,15,domain-stratified; mp_id grouping not specified,baseline epoch-44.pt,checkpoints/Ni_bulk_slab_baseline_run-123.model,baseline log; metrics 276.7/80.1 test
+Ni_bulk_slab_group_v2_run-123,training_v2/Ni_train/Ni_valid/Ni_test.extxyz,53,7,36,"explicit mp_id: valid mp-23, test mp-1014111",group-v2 epoch-1.pt,Ni_bulk_slab_group_v2.model + compiled.model,final log; metrics 354.1/572.6 test
+current_local_demonstrator,data/training_v2 split,0,0,36,inference only,none,artifacts/Ni_bulk_slab_group_v2.model,outputs/run_summary.json; no training

@@ -1,0 +1,21 @@
+{
+  "artifact": "C:\\Users\\Asus\\Downloads\\MPtrj_dataset-20261206T215404Z-1-003.zip",
+  "size_bytes": 12489,
+  "sha256": "e7f5231383a6767c388a9c7af439c93fee8206ee87f0723a0898d10bea9e7cce",
+  "members": [
+    {
+      "name": "MPtrj_dataset/Ni_audit.csv",
+      "size_bytes": 7240
+    },
+    {
+      "name": "MPtrj_dataset/Ni_bulk_audit.csv",
+      "size_bytes": 2097
+    },
+    {
+      "name": "MPtrj_dataset/Ni_96_audit.csv",
+      "size_bytes": 21933
+    }
+  ],
+  "ni_records": [],
+  "checked_utc": "2026-12-07T02:51:31Z"
+}

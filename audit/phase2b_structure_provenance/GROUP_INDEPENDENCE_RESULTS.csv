@@ -1,0 +1,7 @@
+group_id,candidate_rows,unique_geometry_components,exact_duplicate_components,near_duplicate_components,verified_parent_trajectory_groups,unknown_lineage_groups,independently_sourced_slab_groups,future_validation_eligible_candidates,independence_status,historical_overlap,reason
+mp-1008728,8,6,2,0,0,1,0,0,NOT VERIFIED,YES,mp_id is historical; parent_id does not prove independent trajectory
+mp-1014111,36,36,0,0,0,1,0,0,NOT VERIFIED,YES,mp_id is historical; parent_id does not prove independent trajectory
+mp-10257,5,5,0,0,0,1,0,0,NOT VERIFIED,YES,mp_id is historical; parent_id does not prove independent trajectory
+mp-1094136,39,38,1,0,0,1,0,0,NOT VERIFIED,YES,mp_id is historical; parent_id does not prove independent trajectory
+mp-1246134,1,1,0,0,0,1,0,0,NOT VERIFIED,YES,mp_id is historical; parent_id does not prove independent trajectory
+mp-23,7,6,1,0,0,1,0,0,NOT VERIFIED,YES,mp_id is historical; parent_id does not prove independent trajectory

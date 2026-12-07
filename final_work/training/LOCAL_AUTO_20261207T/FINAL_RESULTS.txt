@@ -1,0 +1,18 @@
+FINAL RESULTS
+run_id=LOCAL_AUTO_20261207T
+device=cpu
+epochs=50 (0-49)
+final_checkpoint=final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-49.pt
+exported_model=final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123.model
+compiled_model=final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_compiled.model
+train_energy_rmse_meV_atom=280.4
+train_force_rmse_meV_A=68.2
+valid_energy_rmse_meV_atom=518.1
+valid_force_rmse_meV_A=0.0_diagnostic_degenerate
+historical_test_energy_rmse_meV_atom=159.758615
+historical_test_force_rmse_meV_A=573.367850
+baseline_test_energy_rmse_meV_atom=354.1
+baseline_test_force_rmse_meV_A=572.6
+energy_change_percent=-54.88
+force_change_percent=0.13
+selection_policy=final_epoch_49; no historical_test used for selection

@@ -1,0 +1,21 @@
+1
+Lattice="0.0 1.754018 1.754018 1.754018 0.0 1.754018 1.754018 1.754018 0.0" Properties=species:S:1:pos:R:3:REF_forces:R:3 config_id=mp-906274-0-0 mp_id=mp-23 domain=bulk REF_energy=-5.72513567 pbc="T T T"
+Ni       0.00000000       0.00000000       0.00000000      -0.00000030      -0.00000099       0.00000026
+1
+Lattice="-1.752899 -1.752899 0.0 -1.752899 0.0 -1.752899 0.0 -1.752899 -1.752899" Properties=species:S:1:pos:R:3:REF_forces:R:3 config_id=mp-1056594-0-0 mp_id=mp-23 domain=bulk REF_energy=-5.77750813 pbc="T T T"
+Ni       0.00000000       0.00000000       0.00000000       0.00000000       0.00000000       0.00000000
+1
+Lattice="-1.75289879 -1.75289879 0.0 -1.75289879 0.0 -1.75289879 -0.0 -1.75289879 -1.75289879" Properties=species:S:1:pos:R:3:REF_forces:R:3 config_id=mp-1056486-0-2 mp_id=mp-23 domain=bulk REF_energy=-5.78107405 pbc="T T T"
+Ni       0.00000000       0.00000000       0.00000000      -0.00000000      -0.00000000       0.00000000
+1
+Lattice="-1.75897665 -1.75897665 0.0 -1.75897665 0.0 -1.75897665 0.0 -1.75897665 -1.75897665" Properties=species:S:1:pos:R:3:REF_forces:R:3 config_id=mp-1056486-0-0 mp_id=mp-23 domain=bulk REF_energy=-5.78043814 pbc="T T T"
+Ni       0.00000000       0.00000000       0.00000000      -0.00000000      -0.00000000      -0.00000000
+1
+Lattice="-1.68393835 -1.68393835 0.0 -1.68393835 0.0 -1.68393835 0.0 -1.68393835 -1.68393835" Properties=species:S:1:pos:R:3:REF_forces:R:3 config_id=mp-1056486-1-1 mp_id=mp-23 domain=bulk REF_energy=-5.68511136 pbc="T T T"
+Ni       0.00000000       0.00000000       0.00000000      -0.00000000      -0.00000000       0.00000000
+1
+Lattice="-1.909188 -1.909188 0.0 -1.909188 0.0 -1.909188 0.0 -1.909188 -1.909188" Properties=species:S:1:pos:R:3:REF_forces:R:3 config_id=mp-1056486-1-0 mp_id=mp-23 domain=bulk REF_energy=-5.46841455 pbc="T T T"
+Ni       0.00000000       0.00000000       0.00000000       0.00000000      -0.00000000       0.00000000
+1
+Lattice="0.0 1.752899 1.752899 1.752899 0.0 1.752899 1.752899 1.752899 0.0" Properties=species:S:1:pos:R:3:REF_forces:R:3 config_id=mp-1793018-0-0 mp_id=mp-23 domain=bulk REF_energy=-5.78013668 pbc="T T T"
+Ni       0.00000000       0.00000000       0.00000000      -0.00000000      -0.00000000       0.00000000

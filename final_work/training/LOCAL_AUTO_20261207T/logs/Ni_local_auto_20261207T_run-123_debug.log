@@ -1,0 +1,301 @@
+2026-12-07 12:04:37.067 INFO: ===========VERIFYING SETTINGS===========
+2026-12-07 12:04:37.068 INFO: MACE version: 0.3.17
+2026-12-07 12:04:37.068 DEBUG: Configuration: Namespace(config=None, name='Ni_local_auto_20261207T', seed=123, work_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T', log_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\logs', model_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T', checkpoints_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\checkpoints', results_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\results', downloads_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\downloads', device='cpu', default_dtype='float64', distributed=False, launcher='slurm', log_level='INFO', plot=True, plot_frequency=0, plot_interaction_e=False, error_table='PerAtomRMSE', model='MACE', r_max=5.0, radial_type='bessel', num_radial_basis=8, num_cutoff_basis=5, pair_repulsion=False, distance_transform='None', apply_cutoff=True, use_last_readout_only=False, use_embedding_readout=False, interaction='RealAgnosticResidualInteractionBlock', interaction_first='RealAgnosticResidualInteractionBlock', max_ell=3, correlation=3, use_reduced_cg=False, use_so3=False, use_agnostic_product=False, num_interactions=2, MLP_irreps='16x0e', radial_MLP='[64, 64, 64]', hidden_irreps='32x0e+32x1o+32x2e+32x3o', edge_irreps=None, use_edge_irreps_first=False, num_channels=32, max_L=3, gate='silu', kspace_cutoff_factor=1.5, atomic_multipoles_max_l=0, atomic_multipoles_smearing_width=1.0, field_feature_max_l=0, field_feature_widths='[1.0]', field_feature_norms=None, num_recursion_steps=1, field_si=False, include_electrostatic_self_interaction=False, add_local_electron_energy=False, quadrupole_feature_corrections=False, return_electrostatic_potentials=False, field_norm_factor=0.02, fixedpoint_update_config=None, field_readout_config=None, scaling='rms_forces_scaling', avg_num_neighbors=2.2264150943, compute_avg_num_neighbors=False, compute_stress=False, compute_forces=True, compute_polarizability=False, compute_atomic_dipole=False, compute_magforces=False, train_file='C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_train.extxyz', valid_file='C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_valid.extxyz', valid_fraction=0.1, test_file=None, test_dir=None, multi_processed_test=False, num_workers=0, pin_memory=True, atomic_numbers=None, mean=None, std=None, statistics_file=None, les_arguments=None, E0s=None, pseudolabel_replay=False, pseudolabel_replay_compute_stress=False, heads=None, multiheads_finetuning=True, foundation_head=None, weight_pt_head=1.0, real_pt_data_ratio_threshold=0.1, num_samples_pt=10000, force_mh_ft_lr=False, subselect_pt='random', filter_type_pt='none', allow_random_padding_pt=True, pt_train_file=None, pt_valid_file=None, foundation_model_elements=False, keep_isolated_atoms=False, lora=False, lora_rank=4, lora_alpha=1.0, energy_key='REF_energy', forces_key='REF_forces', virials_key='REF_virials', stress_key='REF_stress', dipole_key='dipole', polarizability_key='polarizability', magmom_key='REF_magmom', magforces_key='REF_magforces', head_key='head', charges_key='REF_charges', elec_temp_key='elec_temp', total_spin_key='total_spin', total_charge_key='total_charge', embedding_specs=None, skip_evaluate_heads='pt_head', loss='weighted', forces_weight=100.0, swa_forces_weight=100.0, magforces_weight=100.0, swa_magforces_weight=100.0, energy_weight=1.0, swa_energy_weight=1000.0, virials_weight=1.0, swa_virials_weight=10.0, stress_weight=1.0, swa_stress_weight=10.0, dipole_weight=1.0, swa_dipole_weight=1.0, swa_polarizability_weight=1.0, polarizability_weight=1.0, config_type_weights='{"Default":1.0}', huber_delta=0.01, optimizer='adam', beta=0.9, beta1_schedulefree=0.9, beta2_schedulefree=0.98, warmup_steps_schedulefree=0, batch_size=2, valid_batch_size=10, lr=0.01, swa_lr=0.001, weight_decay=5e-07, lr_params_factors='{"embedding_lr_factor": 1.0, "interactions_lr_factor": 1.0, "products_lr_factor": 1.0, "readouts_lr_factor": 1.0}', freeze=None, amsgrad=True, scheduler='ReduceLROnPlateau', lr_factor=0.8, scheduler_patience=50, lr_scheduler_gamma=0.9993, swa=False, start_swa=None, lbfgs=False, ema=False, ema_decay=0.99, max_num_epochs=1, patience=2048, foundation_model=None, foundation_model_kwargs='{}', foundation_model_readout=True, finetune_dipoles_polarizabilities=False, eval_interval=1, keep_checkpoints=True, save_all_checkpoints=True, restart_latest=False, save_cpu=True, clip_grad=10.0, dry_run=True, enable_cueq=False, only_cueq=False, cueq_conv_fusion=False, enable_oeq=False, wandb=False, wandb_dir=None, wandb_project='', wandb_entity='', wandb_name='', wandb_log_hypers=['num_channels', 'max_L', 'correlation', 'lr', 'swa_lr', 'weight_decay', 'batch_size', 'max_num_epochs', 'start_swa', 'energy_weight', 'forces_weight'], num_mag_radial_basis_one_body=10, m_max=None, max_m_ell=3, num_mag_radial_basis=8, use_magmom_one_body=False, train_one_body_contribution=True, data_aug_magmom=False, data_aug_magmom_mode='non-soc', key_specification=KeySpecification(info_keys={'energy': 'REF_energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'REF_forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'}))
+2026-12-07 12:04:37.069 INFO: Using CPU
+2026-12-07 12:04:37.229 DEBUG: Popen(['git', 'version'], cwd=C:\Users\Asus\Documents\Default Project, stdin=None, shell=False, universal_newlines=False)
+2026-12-07 12:04:37.722 DEBUG: Popen(['git', 'version'], cwd=C:\Users\Asus\Documents\Default Project, stdin=None, shell=False, universal_newlines=False)
+2026-12-07 12:04:37.772 DEBUG: sys.platform='win32', git_executable='git'
+2026-12-07 12:04:37.772 DEBUG: Error accessing Git repository: C:\Users\Asus\Documents\Default Project
+2026-12-07 12:04:37.772 INFO: ===========LOADING INPUT DATA===========
+2026-12-07 12:04:37.772 INFO: Using heads: ['Default']
+2026-12-07 12:04:37.772 INFO: Using the key specifications to parse data:
+2026-12-07 12:04:37.772 INFO: Default: KeySpecification(info_keys={'energy': 'REF_energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'REF_forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'})
+2026-12-07 12:04:37.772 INFO: =============    Processing head Default     ===========
+2026-12-07 12:04:37.772 DEBUG: Loading training file: C:\Users\Asus\Documents\Default Project\data\training_v2\Ni_train.extxyz
+2026-12-07 12:04:37.828 INFO: Training set 1/1 [energy: 53, stress: 0, virials: 0, dipole components: 0, head: 53, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 53, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:04:37.828 INFO: Total Training set [energy: 53, stress: 0, virials: 0, dipole components: 0, head: 53, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 53, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:04:37.840 INFO: Validation set 1/1 [energy: 7, stress: 0, virials: 0, dipole components: 0, head: 7, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 7, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:04:37.840 INFO: Total Validation set [energy: 7, stress: 0, virials: 0, dipole components: 0, head: 7, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 7, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:04:37.840 INFO: Total number of configurations: train=53, valid=7, tests=[],
+2026-12-07 12:04:37.840 WARNING: Validation batch size (10) is larger than the number of validation data (7)
+2026-12-07 12:04:37.841 INFO: Atomic Numbers used: [np.int64(28)]
+2026-12-07 12:05:18.717 INFO: ===========VERIFYING SETTINGS===========
+2026-12-07 12:05:18.718 INFO: MACE version: 0.3.17
+2026-12-07 12:05:18.718 DEBUG: Configuration: Namespace(config=None, name='Ni_local_auto_20261207T', seed=123, work_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T', log_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\logs', model_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T', checkpoints_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\checkpoints', results_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\results', downloads_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\downloads', device='cpu', default_dtype='float64', distributed=False, launcher='slurm', log_level='INFO', plot=True, plot_frequency=0, plot_interaction_e=False, error_table='PerAtomRMSE', model='MACE', r_max=5.0, radial_type='bessel', num_radial_basis=8, num_cutoff_basis=5, pair_repulsion=False, distance_transform='None', apply_cutoff=True, use_last_readout_only=False, use_embedding_readout=False, interaction='RealAgnosticResidualInteractionBlock', interaction_first='RealAgnosticResidualInteractionBlock', max_ell=3, correlation=3, use_reduced_cg=False, use_so3=False, use_agnostic_product=False, num_interactions=2, MLP_irreps='16x0e', radial_MLP='[64, 64, 64]', hidden_irreps='32x0e+32x1o+32x2e+32x3o', edge_irreps=None, use_edge_irreps_first=False, num_channels=32, max_L=3, gate='silu', kspace_cutoff_factor=1.5, atomic_multipoles_max_l=0, atomic_multipoles_smearing_width=1.0, field_feature_max_l=0, field_feature_widths='[1.0]', field_feature_norms=None, num_recursion_steps=1, field_si=False, include_electrostatic_self_interaction=False, add_local_electron_energy=False, quadrupole_feature_corrections=False, return_electrostatic_potentials=False, field_norm_factor=0.02, fixedpoint_update_config=None, field_readout_config=None, scaling='rms_forces_scaling', avg_num_neighbors=2.2264150943, compute_avg_num_neighbors=False, compute_stress=False, compute_forces=True, compute_polarizability=False, compute_atomic_dipole=False, compute_magforces=False, train_file='C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_train.extxyz', valid_file='C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_valid.extxyz', valid_fraction=0.1, test_file=None, test_dir=None, multi_processed_test=False, num_workers=0, pin_memory=True, atomic_numbers=None, mean=None, std=None, statistics_file=None, les_arguments=None, E0s='average', pseudolabel_replay=False, pseudolabel_replay_compute_stress=False, heads=None, multiheads_finetuning=True, foundation_head=None, weight_pt_head=1.0, real_pt_data_ratio_threshold=0.1, num_samples_pt=10000, force_mh_ft_lr=False, subselect_pt='random', filter_type_pt='none', allow_random_padding_pt=True, pt_train_file=None, pt_valid_file=None, foundation_model_elements=False, keep_isolated_atoms=False, lora=False, lora_rank=4, lora_alpha=1.0, energy_key='REF_energy', forces_key='REF_forces', virials_key='REF_virials', stress_key='REF_stress', dipole_key='dipole', polarizability_key='polarizability', magmom_key='REF_magmom', magforces_key='REF_magforces', head_key='head', charges_key='REF_charges', elec_temp_key='elec_temp', total_spin_key='total_spin', total_charge_key='total_charge', embedding_specs=None, skip_evaluate_heads='pt_head', loss='weighted', forces_weight=100.0, swa_forces_weight=100.0, magforces_weight=100.0, swa_magforces_weight=100.0, energy_weight=1.0, swa_energy_weight=1000.0, virials_weight=1.0, swa_virials_weight=10.0, stress_weight=1.0, swa_stress_weight=10.0, dipole_weight=1.0, swa_dipole_weight=1.0, swa_polarizability_weight=1.0, polarizability_weight=1.0, config_type_weights='{"Default":1.0}', huber_delta=0.01, optimizer='adam', beta=0.9, beta1_schedulefree=0.9, beta2_schedulefree=0.98, warmup_steps_schedulefree=0, batch_size=2, valid_batch_size=7, lr=0.01, swa_lr=0.001, weight_decay=5e-07, lr_params_factors='{"embedding_lr_factor": 1.0, "interactions_lr_factor": 1.0, "products_lr_factor": 1.0, "readouts_lr_factor": 1.0}', freeze=None, amsgrad=True, scheduler='ReduceLROnPlateau', lr_factor=0.8, scheduler_patience=50, lr_scheduler_gamma=0.9993, swa=False, start_swa=None, lbfgs=False, ema=False, ema_decay=0.99, max_num_epochs=1, patience=2048, foundation_model=None, foundation_model_kwargs='{}', foundation_model_readout=True, finetune_dipoles_polarizabilities=False, eval_interval=1, keep_checkpoints=True, save_all_checkpoints=True, restart_latest=False, save_cpu=True, clip_grad=10.0, dry_run=True, enable_cueq=False, only_cueq=False, cueq_conv_fusion=False, enable_oeq=False, wandb=False, wandb_dir=None, wandb_project='', wandb_entity='', wandb_name='', wandb_log_hypers=['num_channels', 'max_L', 'correlation', 'lr', 'swa_lr', 'weight_decay', 'batch_size', 'max_num_epochs', 'start_swa', 'energy_weight', 'forces_weight'], num_mag_radial_basis_one_body=10, m_max=None, max_m_ell=3, num_mag_radial_basis=8, use_magmom_one_body=False, train_one_body_contribution=True, data_aug_magmom=False, data_aug_magmom_mode='non-soc', key_specification=KeySpecification(info_keys={'energy': 'REF_energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'REF_forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'}))
+2026-12-07 12:05:18.719 INFO: Using CPU
+2026-12-07 12:05:18.886 DEBUG: Popen(['git', 'version'], cwd=C:\Users\Asus\Documents\Default Project, stdin=None, shell=False, universal_newlines=False)
+2026-12-07 12:05:19.014 DEBUG: Popen(['git', 'version'], cwd=C:\Users\Asus\Documents\Default Project, stdin=None, shell=False, universal_newlines=False)
+2026-12-07 12:05:19.067 DEBUG: sys.platform='win32', git_executable='git'
+2026-12-07 12:05:19.069 DEBUG: Error accessing Git repository: C:\Users\Asus\Documents\Default Project
+2026-12-07 12:05:19.069 INFO: ===========LOADING INPUT DATA===========
+2026-12-07 12:05:19.069 INFO: Using heads: ['Default']
+2026-12-07 12:05:19.069 INFO: Using the key specifications to parse data:
+2026-12-07 12:05:19.069 INFO: Default: KeySpecification(info_keys={'energy': 'REF_energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'REF_forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'})
+2026-12-07 12:05:19.069 INFO: =============    Processing head Default     ===========
+2026-12-07 12:05:19.069 DEBUG: Loading training file: C:\Users\Asus\Documents\Default Project\data\training_v2\Ni_train.extxyz
+2026-12-07 12:05:19.130 INFO: Training set 1/1 [energy: 53, stress: 0, virials: 0, dipole components: 0, head: 53, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 53, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:05:19.130 INFO: Total Training set [energy: 53, stress: 0, virials: 0, dipole components: 0, head: 53, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 53, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:05:19.137 INFO: Validation set 1/1 [energy: 7, stress: 0, virials: 0, dipole components: 0, head: 7, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 7, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:05:19.139 INFO: Total Validation set [energy: 7, stress: 0, virials: 0, dipole components: 0, head: 7, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 7, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:05:19.139 INFO: Total number of configurations: train=53, valid=7, tests=[],
+2026-12-07 12:05:19.141 INFO: Atomic Numbers used: [np.int64(28)]
+2026-12-07 12:05:19.141 INFO: Isolated Atomic Energies (E0s) not in training file, using command line argument
+2026-12-07 12:05:19.141 INFO: Computing average Atomic Energies using least squares regression
+2026-12-07 12:05:19.146 INFO: Atomic Energies used (z: eV) for head Default: {28: -4.8082128303497615}
+2026-12-07 12:05:19.146 INFO: Processing datasets for head 'Default'
+2026-12-07 12:05:19.297 DEBUG: Successfully loaded dataset from ASE files: ['C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_train.extxyz']
+2026-12-07 12:05:19.297 INFO: Combining 1 list datasets for head 'Default'
+2026-12-07 12:05:19.309 DEBUG: Successfully loaded validation dataset from ASE files: ['C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_valid.extxyz']
+2026-12-07 12:05:19.309 INFO: Combining 1 list datasets for head 'Default_valid'
+2026-12-07 12:05:19.311 INFO: Combined validation datasets for Default
+2026-12-07 12:05:19.311 INFO: Head 'Default' training dataset size: 53
+2026-12-07 12:05:19.311 INFO: Average number of neighbors: 2.2264150943
+2026-12-07 12:05:19.311 INFO: During training the following quantities will be reported: energy, forces
+2026-12-07 12:05:19.311 INFO: ===========MODEL DETAILS===========
+2026-12-07 12:05:19.451 INFO: Building model
+2026-12-07 12:05:19.452 INFO: Message passing with 32 channels and max_L=3 (32x0e+32x1o+32x2e+32x3o)
+2026-12-07 12:05:19.452 INFO: 2 layers, each with correlation order: 3 (body order: 4) and spherical harmonics up to: l=3
+2026-12-07 12:05:19.452 INFO: 8 radial and 5 basis functions
+2026-12-07 12:05:19.452 INFO: Radial cutoff: 5.0 A (total receptive field for each atom: 10.0 A)
+2026-12-07 12:05:19.452 INFO: Distance transform for radial basis functions: None
+2026-12-07 12:05:19.452 INFO: Hidden irreps: 32x0e+32x1o+32x2e+32x3o
+2026-12-07 12:05:19.474 WARNING: MACE v1.0 removes the silent rewrite of an unsupported --interaction_first to RealAgnosticInteractionBlock (--interaction_first RealAgnosticResidualInteractionBlock is being replaced by RealAgnosticInteractionBlock for --model MACE): a config value the tool overwrites without a word is worse than a rejected one: the run trains a different architecture than the user asked for and nothing says so. v1 fails the combination in config validation. See the MACE v1.0 migration guide.
+2026-12-07 12:05:23.781 INFO: ===========OPTIMIZER INFORMATION===========
+2026-12-07 12:05:23.781 INFO: Using ADAM as parameter optimizer
+2026-12-07 12:05:23.781 INFO: Batch size: 2
+2026-12-07 12:05:23.781 INFO: Number of gradient updates: 26
+2026-12-07 12:05:23.781 INFO: Learning rate: 0.01, weight decay: 5e-07
+2026-12-07 12:05:23.781 INFO: WeightedEnergyForcesLoss(energy_weight=1.000, forces_weight=100.000)
+2026-12-07 12:05:23.784 INFO: === Layer's learning rates ===
+2026-12-07 12:05:23.787 INFO: Param group 0: lr = 0.01
+2026-12-07 12:05:23.787 INFO: Param group 1: lr = 0.01
+2026-12-07 12:05:23.787 INFO: Param group 2: lr = 0.01
+2026-12-07 12:05:23.789 INFO: Param group 3: lr = 0.01
+2026-12-07 12:05:23.789 INFO: Param group 4: lr = 0.01
+2026-12-07 12:05:23.789 INFO: DRY RUN mode enabled. Stopping now.
+2026-12-07 12:05:58.264 INFO: ===========VERIFYING SETTINGS===========
+2026-12-07 12:05:58.264 INFO: MACE version: 0.3.17
+2026-12-07 12:05:58.265 DEBUG: Configuration: Namespace(config=None, name='Ni_local_auto_20261207T', seed=123, work_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T', log_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\logs', model_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T', checkpoints_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\checkpoints', results_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\results', downloads_dir='C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\downloads', device='cpu', default_dtype='float64', distributed=False, launcher='slurm', log_level='INFO', plot=True, plot_frequency=0, plot_interaction_e=False, error_table='PerAtomRMSE', model='MACE', r_max=5.0, radial_type='bessel', num_radial_basis=8, num_cutoff_basis=5, pair_repulsion=False, distance_transform='None', apply_cutoff=True, use_last_readout_only=False, use_embedding_readout=False, interaction='RealAgnosticResidualInteractionBlock', interaction_first='RealAgnosticResidualInteractionBlock', max_ell=3, correlation=3, use_reduced_cg=False, use_so3=False, use_agnostic_product=False, num_interactions=2, MLP_irreps='16x0e', radial_MLP='[64, 64, 64]', hidden_irreps='32x0e+32x1o+32x2e+32x3o', edge_irreps=None, use_edge_irreps_first=False, num_channels=32, max_L=3, gate='silu', kspace_cutoff_factor=1.5, atomic_multipoles_max_l=0, atomic_multipoles_smearing_width=1.0, field_feature_max_l=0, field_feature_widths='[1.0]', field_feature_norms=None, num_recursion_steps=1, field_si=False, include_electrostatic_self_interaction=False, add_local_electron_energy=False, quadrupole_feature_corrections=False, return_electrostatic_potentials=False, field_norm_factor=0.02, fixedpoint_update_config=None, field_readout_config=None, scaling='rms_forces_scaling', avg_num_neighbors=2.2264150943, compute_avg_num_neighbors=False, compute_stress=False, compute_forces=True, compute_polarizability=False, compute_atomic_dipole=False, compute_magforces=False, train_file='C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_train.extxyz', valid_file='C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_valid.extxyz', valid_fraction=0.1, test_file=None, test_dir=None, multi_processed_test=False, num_workers=0, pin_memory=True, atomic_numbers=None, mean=None, std=None, statistics_file=None, les_arguments=None, E0s='average', pseudolabel_replay=False, pseudolabel_replay_compute_stress=False, heads=None, multiheads_finetuning=True, foundation_head=None, weight_pt_head=1.0, real_pt_data_ratio_threshold=0.1, num_samples_pt=10000, force_mh_ft_lr=False, subselect_pt='random', filter_type_pt='none', allow_random_padding_pt=True, pt_train_file=None, pt_valid_file=None, foundation_model_elements=False, keep_isolated_atoms=False, lora=False, lora_rank=4, lora_alpha=1.0, energy_key='REF_energy', forces_key='REF_forces', virials_key='REF_virials', stress_key='REF_stress', dipole_key='dipole', polarizability_key='polarizability', magmom_key='REF_magmom', magforces_key='REF_magforces', head_key='head', charges_key='REF_charges', elec_temp_key='elec_temp', total_spin_key='total_spin', total_charge_key='total_charge', embedding_specs=None, skip_evaluate_heads='pt_head', loss='weighted', forces_weight=100.0, swa_forces_weight=100.0, magforces_weight=100.0, swa_magforces_weight=100.0, energy_weight=1.0, swa_energy_weight=1000.0, virials_weight=1.0, swa_virials_weight=10.0, stress_weight=1.0, swa_stress_weight=10.0, dipole_weight=1.0, swa_dipole_weight=1.0, swa_polarizability_weight=1.0, polarizability_weight=1.0, config_type_weights='{"Default":1.0}', huber_delta=0.01, optimizer='adam', beta=0.9, beta1_schedulefree=0.9, beta2_schedulefree=0.98, warmup_steps_schedulefree=0, batch_size=2, valid_batch_size=7, lr=0.01, swa_lr=0.001, weight_decay=5e-07, lr_params_factors='{"embedding_lr_factor": 1.0, "interactions_lr_factor": 1.0, "products_lr_factor": 1.0, "readouts_lr_factor": 1.0}', freeze=None, amsgrad=True, scheduler='ExponentialLR', lr_factor=0.8, scheduler_patience=50, lr_scheduler_gamma=0.9993, swa=False, start_swa=None, lbfgs=False, ema=False, ema_decay=0.99, max_num_epochs=50, patience=2048, foundation_model=None, foundation_model_kwargs='{}', foundation_model_readout=True, finetune_dipoles_polarizabilities=False, eval_interval=1, keep_checkpoints=True, save_all_checkpoints=True, restart_latest=False, save_cpu=True, clip_grad=10.0, dry_run=False, enable_cueq=False, only_cueq=False, cueq_conv_fusion=False, enable_oeq=False, wandb=False, wandb_dir=None, wandb_project='', wandb_entity='', wandb_name='', wandb_log_hypers=['num_channels', 'max_L', 'correlation', 'lr', 'swa_lr', 'weight_decay', 'batch_size', 'max_num_epochs', 'start_swa', 'energy_weight', 'forces_weight'], num_mag_radial_basis_one_body=10, m_max=None, max_m_ell=3, num_mag_radial_basis=8, use_magmom_one_body=False, train_one_body_contribution=True, data_aug_magmom=False, data_aug_magmom_mode='non-soc', key_specification=KeySpecification(info_keys={'energy': 'REF_energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'REF_forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'}))
+2026-12-07 12:05:58.265 INFO: Using CPU
+2026-12-07 12:05:58.416 DEBUG: Popen(['git', 'version'], cwd=C:\Users\Asus\Documents\Default Project, stdin=None, shell=False, universal_newlines=False)
+2026-12-07 12:05:58.489 DEBUG: Popen(['git', 'version'], cwd=C:\Users\Asus\Documents\Default Project, stdin=None, shell=False, universal_newlines=False)
+2026-12-07 12:05:58.548 DEBUG: sys.platform='win32', git_executable='git'
+2026-12-07 12:05:58.550 DEBUG: Error accessing Git repository: C:\Users\Asus\Documents\Default Project
+2026-12-07 12:05:58.550 INFO: ===========LOADING INPUT DATA===========
+2026-12-07 12:05:58.550 INFO: Using heads: ['Default']
+2026-12-07 12:05:58.550 INFO: Using the key specifications to parse data:
+2026-12-07 12:05:58.550 INFO: Default: KeySpecification(info_keys={'energy': 'REF_energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'REF_forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'})
+2026-12-07 12:05:58.550 INFO: =============    Processing head Default     ===========
+2026-12-07 12:05:58.553 DEBUG: Loading training file: C:\Users\Asus\Documents\Default Project\data\training_v2\Ni_train.extxyz
+2026-12-07 12:05:58.599 INFO: Training set 1/1 [energy: 53, stress: 0, virials: 0, dipole components: 0, head: 53, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 53, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:05:58.600 INFO: Total Training set [energy: 53, stress: 0, virials: 0, dipole components: 0, head: 53, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 53, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:05:58.603 INFO: Validation set 1/1 [energy: 7, stress: 0, virials: 0, dipole components: 0, head: 7, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 7, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:05:58.605 INFO: Total Validation set [energy: 7, stress: 0, virials: 0, dipole components: 0, head: 7, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 7, charges: 0, magmom: 0, magforces: 0]
+2026-12-07 12:05:58.605 INFO: Total number of configurations: train=53, valid=7, tests=[],
+2026-12-07 12:05:58.605 INFO: Atomic Numbers used: [np.int64(28)]
+2026-12-07 12:05:58.605 INFO: Isolated Atomic Energies (E0s) not in training file, using command line argument
+2026-12-07 12:05:58.607 INFO: Computing average Atomic Energies using least squares regression
+2026-12-07 12:05:58.607 INFO: Atomic Energies used (z: eV) for head Default: {28: -4.8082128303497615}
+2026-12-07 12:05:58.607 INFO: Processing datasets for head 'Default'
+2026-12-07 12:05:58.698 DEBUG: Successfully loaded dataset from ASE files: ['C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_train.extxyz']
+2026-12-07 12:05:58.699 INFO: Combining 1 list datasets for head 'Default'
+2026-12-07 12:05:58.709 DEBUG: Successfully loaded validation dataset from ASE files: ['C:\\Users\\Asus\\Documents\\Default Project\\data\\training_v2\\Ni_valid.extxyz']
+2026-12-07 12:05:58.710 INFO: Combining 1 list datasets for head 'Default_valid'
+2026-12-07 12:05:58.710 INFO: Combined validation datasets for Default
+2026-12-07 12:05:58.711 INFO: Head 'Default' training dataset size: 53
+2026-12-07 12:05:58.713 INFO: Average number of neighbors: 2.2264150943
+2026-12-07 12:05:58.713 INFO: During training the following quantities will be reported: energy, forces
+2026-12-07 12:05:58.713 INFO: ===========MODEL DETAILS===========
+2026-12-07 12:05:58.788 INFO: Building model
+2026-12-07 12:05:58.788 INFO: Message passing with 32 channels and max_L=3 (32x0e+32x1o+32x2e+32x3o)
+2026-12-07 12:05:58.788 INFO: 2 layers, each with correlation order: 3 (body order: 4) and spherical harmonics up to: l=3
+2026-12-07 12:05:58.788 INFO: 8 radial and 5 basis functions
+2026-12-07 12:05:58.788 INFO: Radial cutoff: 5.0 A (total receptive field for each atom: 10.0 A)
+2026-12-07 12:05:58.788 INFO: Distance transform for radial basis functions: None
+2026-12-07 12:05:58.788 INFO: Hidden irreps: 32x0e+32x1o+32x2e+32x3o
+2026-12-07 12:05:58.793 WARNING: MACE v1.0 removes the silent rewrite of an unsupported --interaction_first to RealAgnosticInteractionBlock (--interaction_first RealAgnosticResidualInteractionBlock is being replaced by RealAgnosticInteractionBlock for --model MACE): a config value the tool overwrites without a word is worse than a rejected one: the run trains a different architecture than the user asked for and nothing says so. v1 fails the combination in config validation. See the MACE v1.0 migration guide.
+2026-12-07 12:06:02.987 INFO: ===========OPTIMIZER INFORMATION===========
+2026-12-07 12:06:02.987 INFO: Using ADAM as parameter optimizer
+2026-12-07 12:06:02.987 INFO: Batch size: 2
+2026-12-07 12:06:02.987 INFO: Number of gradient updates: 1325
+2026-12-07 12:06:02.987 INFO: Learning rate: 0.01, weight decay: 5e-07
+2026-12-07 12:06:02.987 INFO: WeightedEnergyForcesLoss(energy_weight=1.000, forces_weight=100.000)
+2026-12-07 12:06:02.990 INFO: === Layer's learning rates ===
+2026-12-07 12:06:02.990 INFO: Param group 0: lr = 0.01
+2026-12-07 12:06:02.992 INFO: Param group 1: lr = 0.01
+2026-12-07 12:06:02.992 INFO: Param group 2: lr = 0.01
+2026-12-07 12:06:02.992 INFO: Param group 3: lr = 0.01
+2026-12-07 12:06:02.992 INFO: Param group 4: lr = 0.01
+2026-12-07 12:06:02.992 INFO: Using gradient clipping with tolerance=10.000
+2026-12-07 12:06:02.992 INFO: 
+2026-12-07 12:06:02.992 INFO: ===========TRAINING===========
+2026-12-07 12:06:02.992 INFO: Started training, reporting errors on validation set
+2026-12-07 12:06:02.992 INFO: Loss metrics on validation set
+2026-12-07 12:06:03.687 INFO: Initial: head: Default, loss=0.17551042, RMSE_E_per_atom= 1108.41 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:06:16.762 INFO: Epoch 0: head: Default, loss=0.03821243, RMSE_E_per_atom=  517.19 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:06:16.769 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-0.pt
+2026-12-07 12:06:28.092 INFO: Epoch 1: head: Default, loss=0.03070914, RMSE_E_per_atom=  463.64 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:06:28.095 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-1.pt
+2026-12-07 12:06:39.355 INFO: Epoch 2: head: Default, loss=0.01527604, RMSE_E_per_atom=  327.00 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:06:39.357 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-2.pt
+2026-12-07 12:06:50.325 INFO: Epoch 3: head: Default, loss=0.00302998, RMSE_E_per_atom=  145.64 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:06:50.332 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-3.pt
+2026-12-07 12:07:01.111 INFO: Epoch 4: head: Default, loss=0.01302899, RMSE_E_per_atom=  302.00 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:07:01.119 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-4.pt
+2026-12-07 12:07:11.858 INFO: Epoch 5: head: Default, loss=0.03295308, RMSE_E_per_atom=  480.28 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:07:11.858 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-5.pt
+2026-12-07 12:07:23.159 INFO: Epoch 6: head: Default, loss=0.01131657, RMSE_E_per_atom=  281.45 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:07:23.161 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-6.pt
+2026-12-07 12:07:34.296 INFO: Epoch 7: head: Default, loss=0.02363366, RMSE_E_per_atom=  406.74 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:07:34.297 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-7.pt
+2026-12-07 12:07:45.258 INFO: Epoch 8: head: Default, loss=0.02129858, RMSE_E_per_atom=  386.12 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:07:45.258 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-8.pt
+2026-12-07 12:07:56.207 INFO: Epoch 9: head: Default, loss=0.02349547, RMSE_E_per_atom=  405.55 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:07:56.209 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-9.pt
+2026-12-07 12:08:06.670 INFO: Epoch 10: head: Default, loss=0.01783701, RMSE_E_per_atom=  353.35 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:08:06.670 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-10.pt
+2026-12-07 12:08:17.328 INFO: Epoch 11: head: Default, loss=0.03341899, RMSE_E_per_atom=  483.67 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:08:17.328 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-11.pt
+2026-12-07 12:08:28.787 INFO: Epoch 12: head: Default, loss=0.00733108, RMSE_E_per_atom=  226.53 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:08:28.787 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-12.pt
+2026-12-07 12:08:39.557 INFO: Epoch 13: head: Default, loss=0.02156588, RMSE_E_per_atom=  388.54 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:08:39.569 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-13.pt
+2026-12-07 12:08:50.699 INFO: Epoch 14: head: Default, loss=0.02665318, RMSE_E_per_atom=  431.94 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:08:50.699 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-14.pt
+2026-12-07 12:09:01.744 INFO: Epoch 15: head: Default, loss=0.01353461, RMSE_E_per_atom=  307.80 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:09:01.746 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-15.pt
+2026-12-07 12:09:12.386 INFO: Epoch 16: head: Default, loss=0.01157046, RMSE_E_per_atom=  284.59 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:09:12.386 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-16.pt
+2026-12-07 12:09:22.805 INFO: Epoch 17: head: Default, loss=0.03269789, RMSE_E_per_atom=  478.42 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:09:22.805 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-17.pt
+2026-12-07 12:09:33.352 INFO: Epoch 18: head: Default, loss=0.02288169, RMSE_E_per_atom=  400.21 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:09:33.360 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-18.pt
+2026-12-07 12:09:44.666 INFO: Epoch 19: head: Default, loss=0.05402772, RMSE_E_per_atom=  614.97 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:09:44.666 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-19.pt
+2026-12-07 12:09:55.912 INFO: Epoch 20: head: Default, loss=0.00796473, RMSE_E_per_atom=  236.12 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:09:55.914 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-20.pt
+2026-12-07 12:10:07.233 INFO: Epoch 21: head: Default, loss=0.01866552, RMSE_E_per_atom=  361.47 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:10:07.235 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-21.pt
+2026-12-07 12:10:18.036 INFO: Epoch 22: head: Default, loss=0.02660035, RMSE_E_per_atom=  431.51 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:10:18.039 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-22.pt
+2026-12-07 12:10:29.020 INFO: Epoch 23: head: Default, loss=0.01942321, RMSE_E_per_atom=  368.73 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:10:29.024 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-23.pt
+2026-12-07 12:10:40.500 INFO: Epoch 24: head: Default, loss=0.02588783, RMSE_E_per_atom=  425.69 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:10:40.506 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-24.pt
+2026-12-07 12:10:51.733 INFO: Epoch 25: head: Default, loss=0.02613017, RMSE_E_per_atom=  427.68 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:10:51.735 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-25.pt
+2026-12-07 12:11:02.783 INFO: Epoch 26: head: Default, loss=0.00731113, RMSE_E_per_atom=  226.23 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:11:02.787 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-26.pt
+2026-12-07 12:11:13.868 INFO: Epoch 27: head: Default, loss=0.02057947, RMSE_E_per_atom=  379.55 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:11:13.870 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-27.pt
+2026-12-07 12:11:24.268 INFO: Epoch 28: head: Default, loss=0.00655687, RMSE_E_per_atom=  214.24 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:11:24.277 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-28.pt
+2026-12-07 12:11:35.519 INFO: Epoch 29: head: Default, loss=0.04168251, RMSE_E_per_atom=  540.16 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:11:35.532 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-29.pt
+2026-12-07 12:11:47.442 INFO: Epoch 30: head: Default, loss=0.01755517, RMSE_E_per_atom=  350.55 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:11:47.442 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-30.pt
+2026-12-07 12:11:58.679 INFO: Epoch 31: head: Default, loss=0.00347601, RMSE_E_per_atom=  155.99 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:11:58.681 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-31.pt
+2026-12-07 12:12:09.464 INFO: Epoch 32: head: Default, loss=0.00184865, RMSE_E_per_atom=  113.76 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:12:09.464 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-32.pt
+2026-12-07 12:12:20.534 INFO: Epoch 33: head: Default, loss=0.04078917, RMSE_E_per_atom=  534.34 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:12:20.536 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-33.pt
+2026-12-07 12:12:31.750 INFO: Epoch 34: head: Default, loss=0.01650497, RMSE_E_per_atom=  339.90 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:12:31.763 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-34.pt
+2026-12-07 12:12:42.570 INFO: Epoch 35: head: Default, loss=0.02236199, RMSE_E_per_atom=  395.64 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:12:42.575 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-35.pt
+2026-12-07 12:12:54.140 INFO: Epoch 36: head: Default, loss=0.01372781, RMSE_E_per_atom=  309.99 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:12:54.155 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-36.pt
+2026-12-07 12:13:05.203 INFO: Epoch 37: head: Default, loss=0.02278698, RMSE_E_per_atom=  399.39 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:13:05.204 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-37.pt
+2026-12-07 12:13:15.879 INFO: Epoch 38: head: Default, loss=0.04603732, RMSE_E_per_atom=  567.68 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:13:15.881 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-38.pt
+2026-12-07 12:13:26.869 INFO: Epoch 39: head: Default, loss=0.02665875, RMSE_E_per_atom=  431.99 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:13:26.869 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-39.pt
+2026-12-07 12:13:37.506 INFO: Epoch 40: head: Default, loss=0.01782486, RMSE_E_per_atom=  353.23 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:13:37.507 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-40.pt
+2026-12-07 12:13:48.423 INFO: Epoch 41: head: Default, loss=0.01339650, RMSE_E_per_atom=  306.23 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:13:48.426 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-41.pt
+2026-12-07 12:14:00.091 INFO: Epoch 42: head: Default, loss=0.03265807, RMSE_E_per_atom=  478.13 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:14:00.105 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-42.pt
+2026-12-07 12:14:10.894 INFO: Epoch 43: head: Default, loss=0.00775736, RMSE_E_per_atom=  233.03 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:14:10.904 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-43.pt
+2026-12-07 12:14:21.625 INFO: Epoch 44: head: Default, loss=0.03686192, RMSE_E_per_atom=  507.97 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:14:21.625 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-44.pt
+2026-12-07 12:14:32.602 INFO: Epoch 45: head: Default, loss=0.00313845, RMSE_E_per_atom=  148.22 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:14:32.605 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-45.pt
+2026-12-07 12:14:43.509 INFO: Epoch 46: head: Default, loss=0.04686252, RMSE_E_per_atom=  572.75 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:14:43.509 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-46.pt
+2026-12-07 12:14:55.323 INFO: Epoch 47: head: Default, loss=0.00805502, RMSE_E_per_atom=  237.46 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:14:55.329 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-47.pt
+2026-12-07 12:15:06.638 INFO: Epoch 48: head: Default, loss=0.01532189, RMSE_E_per_atom=  327.50 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:15:06.641 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-48.pt
+2026-12-07 12:15:17.847 INFO: Epoch 49: head: Default, loss=0.03834738, RMSE_E_per_atom=  518.10 meV, RMSE_F=    0.00 meV / A
+2026-12-07 12:15:17.860 DEBUG: Saving checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-49.pt
+2026-12-07 12:15:17.929 INFO: Training complete
+2026-12-07 12:15:17.929 INFO: 
+2026-12-07 12:15:17.929 INFO: ===========RESULTS===========
+2026-12-07 12:15:17.947 INFO: Loading checkpoint: C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123_epoch-49.pt
+2026-12-07 12:15:18.066 INFO: Loaded Stage one model from epoch 49 for evaluation
+2026-12-07 12:15:18.069 INFO: Saving model to C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\checkpoints\Ni_local_auto_20261207T_run-123.model
+2026-12-07 12:15:18.745 WARNING: MACE v1.0 removes the _compiled.model / _stagetwo_compiled.model side artifacts: a deliberate, recorded removal: v1 checkpoints are neutral-format only and deployment artifacts come solely from the v1 export command. See the MACE v1.0 migration guide.
+2026-12-07 12:15:18.755 INFO: Compiling model, saving metadata to C:\Users\Asus\Documents\Default Project\final_work\training\LOCAL_AUTO_20261207T\Ni_local_auto_20261207T_compiled.model
+2026-12-07 12:15:20.896 INFO: Computing metrics for training, validation, and test sets
+2026-12-07 12:15:20.912 INFO: Skipping evaluation for heads: ['pt_head']
+2026-12-07 12:15:20.915 INFO: Evaluating train_Default ...
+2026-12-07 12:15:24.468 INFO: Evaluating valid_Default ...
+2026-12-07 12:15:24.922 INFO: Error-table on TRAIN and VALID:
++---------------+---------------------+------------------+-------------------+
+|  config_type  | RMSE E / meV / atom | RMSE F / meV / A | relative F RMSE % |
++---------------+---------------------+------------------+-------------------+
+| train_Default |          280.4      |         68.2     |         13.27     |
+| valid_Default |          518.1      |          0.0     |         99.57     |
++---------------+---------------------+------------------+-------------------+
+2026-12-07 12:15:24.924 DEBUG: Running inference on train_Default dataset
+2026-12-07 12:15:28.502 DEBUG: Running inference on valid_Default dataset
+2026-12-07 12:15:30.065 DEBUG: STREAM b'IHDR' 16 13
+2026-12-07 12:15:30.065 DEBUG: STREAM b'sBIT' 41 4
+2026-12-07 12:15:30.065 DEBUG: b'sBIT' 41 4 (unknown)
+2026-12-07 12:15:30.065 DEBUG: STREAM b'pHYs' 57 9
+2026-12-07 12:15:30.065 DEBUG: STREAM b'IDAT' 78 1189
+2026-12-07 12:15:30.119 DEBUG: STREAM b'IHDR' 16 13
+2026-12-07 12:15:30.119 DEBUG: STREAM b'sBIT' 41 4
+2026-12-07 12:15:30.119 DEBUG: b'sBIT' 41 4 (unknown)
+2026-12-07 12:15:30.119 DEBUG: STREAM b'pHYs' 57 9
+2026-12-07 12:15:30.119 DEBUG: STREAM b'IDAT' 78 2994
+2026-12-07 12:15:30.157 DEBUG: STREAM b'IHDR' 16 13
+2026-12-07 12:15:30.157 DEBUG: STREAM b'sBIT' 41 4
+2026-12-07 12:15:30.157 DEBUG: b'sBIT' 41 4 (unknown)
+2026-12-07 12:15:30.157 DEBUG: STREAM b'pHYs' 57 9
+2026-12-07 12:15:30.157 DEBUG: STREAM b'IDAT' 78 696
+2026-12-07 12:15:30.164 DEBUG: STREAM b'IHDR' 16 13
+2026-12-07 12:15:30.164 DEBUG: STREAM b'sBIT' 41 4
+2026-12-07 12:15:30.164 DEBUG: b'sBIT' 41 4 (unknown)
+2026-12-07 12:15:30.164 DEBUG: STREAM b'pHYs' 57 9
+2026-12-07 12:15:30.164 DEBUG: STREAM b'IDAT' 78 526
+2026-12-07 12:15:30.165 DEBUG: STREAM b'IHDR' 16 13
+2026-12-07 12:15:30.165 DEBUG: STREAM b'sBIT' 41 4
+2026-12-07 12:15:30.165 DEBUG: b'sBIT' 41 4 (unknown)
+2026-12-07 12:15:30.165 DEBUG: STREAM b'pHYs' 57 9
+2026-12-07 12:15:30.169 DEBUG: STREAM b'IDAT' 78 499
+2026-12-07 12:15:30.169 DEBUG: STREAM b'IHDR' 16 13
+2026-12-07 12:15:30.169 DEBUG: STREAM b'sBIT' 41 4
+2026-12-07 12:15:30.169 DEBUG: b'sBIT' 41 4 (unknown)
+2026-12-07 12:15:30.169 DEBUG: STREAM b'pHYs' 57 9
+2026-12-07 12:15:30.169 DEBUG: STREAM b'IDAT' 78 673
+2026-12-07 12:15:30.169 DEBUG: STREAM b'IHDR' 16 13
+2026-12-07 12:15:30.169 DEBUG: STREAM b'sBIT' 41 4
+2026-12-07 12:15:30.169 DEBUG: b'sBIT' 41 4 (unknown)
+2026-12-07 12:15:30.169 DEBUG: STREAM b'pHYs' 57 9
+2026-12-07 12:15:30.169 DEBUG: STREAM b'IDAT' 78 922
+2026-12-07 12:15:30.169 DEBUG: STREAM b'IHDR' 16 13
+2026-12-07 12:15:30.169 DEBUG: STREAM b'sBIT' 41 4
+2026-12-07 12:15:30.169 DEBUG: b'sBIT' 41 4 (unknown)
+2026-12-07 12:15:30.169 DEBUG: STREAM b'pHYs' 57 9
+2026-12-07 12:15:30.169 DEBUG: STREAM b'IDAT' 78 568
+2026-12-07 12:15:30.169 DEBUG: STREAM b'IHDR' 16 13
+2026-12-07 12:15:30.169 DEBUG: STREAM b'sBIT' 41 4
+2026-12-07 12:15:30.180 DEBUG: b'sBIT' 41 4 (unknown)
+2026-12-07 12:15:30.180 DEBUG: STREAM b'pHYs' 57 9
+2026-12-07 12:15:30.181 DEBUG: STREAM b'IDAT' 78 626
+2026-12-07 12:15:32.541 INFO: Done

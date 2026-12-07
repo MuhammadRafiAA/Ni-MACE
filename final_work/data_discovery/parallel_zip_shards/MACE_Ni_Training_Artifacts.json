@@ -1,0 +1,65 @@
+{
+  "artifact": "C:\\Users\\Asus\\Downloads\\MACE_Ni_Training_Artifacts.zip",
+  "size_bytes": 11298060,
+  "sha256": "604f2ad58bf85e52b9de45957fc88632181f3161f579c2f43bf7afb2ac37171f",
+  "members": [
+    {
+      "name": "logs/Ni_bulk_slab_baseline_run-123.log",
+      "size_bytes": 15911
+    },
+    {
+      "name": "logs/Ni_bulk_slab_baseline_run-123_debug.log",
+      "size_bytes": 23735
+    },
+    {
+      "name": "logs/Ni_bulk_slab_group_v2_run-123.log",
+      "size_bytes": 14508
+    },
+    {
+      "name": "logs/Ni_bulk_slab_group_v2_run-123_debug.log",
+      "size_bytes": 20882
+    },
+    {
+      "name": "results/Ni_bulk_slab_baseline_run-123_train.txt",
+      "size_bytes": 163180
+    },
+    {
+      "name": "results/Ni_bulk_slab_baseline_run-123_train_Default_stage_one.png",
+      "size_bytes": 537817
+    },
+    {
+      "name": "results/Ni_bulk_slab_group_v2_run-123_train.txt",
+      "size_bytes": 131856
+    },
+    {
+      "name": "results/Ni_bulk_slab_group_v2_run-123_train_Default_stage_one.png",
+      "size_bytes": 491298
+    },
+    {
+      "name": "checkpoints/Ni_bulk_slab_baseline_run-123.model",
+      "size_bytes": 2207966
+    },
+    {
+      "name": "checkpoints/Ni_bulk_slab_baseline_run-123_epoch-44.pt",
+      "size_bytes": 3326138
+    },
+    {
+      "name": "checkpoints/Ni_bulk_slab_group_v2_run-123.model",
+      "size_bytes": 33689571
+    },
+    {
+      "name": "checkpoints/Ni_bulk_slab_group_v2_run-123_epoch-1.pt",
+      "size_bytes": 36441615
+    },
+    {
+      "name": "Ni_bulk_slab_group_v2.model",
+      "size_bytes": 33687859
+    },
+    {
+      "name": "Ni_bulk_slab_group_v2_compiled.model",
+      "size_bytes": 33787778
+    }
+  ],
+  "ni_records": [],
+  "checked_utc": "2026-12-07T02:51:32Z"
+}

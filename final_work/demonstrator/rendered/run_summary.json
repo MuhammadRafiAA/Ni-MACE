@@ -1,0 +1,13 @@
+{
+  "model": "C:\\Users\\Asus\\Documents\\Default Project\\artifacts\\Ni_bulk_slab_group_v2.model",
+  "evaluated_configurations": 43,
+  "historical_test_configurations": 36,
+  "validation_configurations": 7,
+  "visualizations": [
+    "C:\\Users\\Asus\\Documents\\Default Project\\final_work\\demonstrator\\rendered\\force_comparison_mp-1014111-0-13.html",
+    "C:\\Users\\Asus\\Documents\\Default Project\\final_work\\demonstrator\\rendered\\force_comparison_mp-1014111-1-16.html",
+    "C:\\Users\\Asus\\Documents\\Default Project\\final_work\\demonstrator\\rendered\\force_comparison_mp-906274-0-0.html"
+  ],
+  "vector_scale_A_per_eV_A": 0.18,
+  "selection_policy": "fixed first/middle representatives; no metric-based selection; historical test comparison-only"
+}

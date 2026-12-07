@@ -1,0 +1,693 @@
+{
+  "artifact": "C:\\Users\\Asus\\Downloads\\MPtrj_dataset-20261206T215404Z-1-006.zip",
+  "size_bytes": 39897,
+  "sha256": "d000a4f1bc0b1322d84cc06d0782db364fb7744510ffa57d906a1290f6ef411b",
+  "members": [
+    {
+      "name": "MPtrj_dataset/training_v2/Ni_train.extxyz",
+      "size_bytes": 30799,
+      "parse_errors": [
+        "cannot use a bytes pattern on a string-like object"
+      ]
+    },
+    {
+      "name": "MPtrj_dataset/Ni_5000.jsonl",
+      "size_bytes": 123100
+    }
+  ],
+  "ni_records": [
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 1,
+      "config_id": "mp-1014111-0-13",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 2,
+      "config_id": "mp-1014111-0-12",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 3,
+      "config_id": "mp-1014111-0-11",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 4,
+      "config_id": "mp-1014111-0-9",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 5,
+      "config_id": "mp-1014111-0-4",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 6,
+      "config_id": "mp-1014111-0-3",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 7,
+      "config_id": "mp-1014111-0-2",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 8,
+      "config_id": "mp-1014111-0-1",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 9,
+      "config_id": "mp-1014111-0-0",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 10,
+      "config_id": "mp-1014111-1-42",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 11,
+      "config_id": "mp-1014111-1-41",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 12,
+      "config_id": "mp-1014111-1-32",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 13,
+      "config_id": "mp-1014111-1-29",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 14,
+      "config_id": "mp-1014111-1-27",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 15,
+      "config_id": "mp-1014111-1-23",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 16,
+      "config_id": "mp-1014111-1-22",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 17,
+      "config_id": "mp-1014111-1-20",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 18,
+      "config_id": "mp-1014111-1-18",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 19,
+      "config_id": "mp-1014111-1-16",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 20,
+      "config_id": "mp-1014111-1-15",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 21,
+      "config_id": "mp-1014111-1-14",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 22,
+      "config_id": "mp-1014111-1-13",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 23,
+      "config_id": "mp-1014111-1-12",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 24,
+      "config_id": "mp-1014111-1-11",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 25,
+      "config_id": "mp-1014111-1-10",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 26,
+      "config_id": "mp-1014111-1-8",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 27,
+      "config_id": "mp-1014111-1-7",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 28,
+      "config_id": "mp-1014111-1-5",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 29,
+      "config_id": "mp-1014111-1-4",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 30,
+      "config_id": "mp-1014111-1-3",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 31,
+      "config_id": "mp-1014111-1-2",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 32,
+      "config_id": "mp-1014111-1-1",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 33,
+      "config_id": "mp-1097879-0-7",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 34,
+      "config_id": "mp-1097879-1-1",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 35,
+      "config_id": "mp-1097879-1-0",
+      "mp_id": "mp-1014111",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 36,
+      "config_id": "mp-1801178-0-0",
+      "mp_id": "mp-1014111",
+      "n_atoms": 2
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 37,
+      "config_id": "mp-1094136-0-28",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 38,
+      "config_id": "mp-1094136-0-27",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 39,
+      "config_id": "mp-1094136-0-26",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 40,
+      "config_id": "mp-1094136-0-25",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 41,
+      "config_id": "mp-1094136-0-24",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 42,
+      "config_id": "mp-1094136-0-23",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 43,
+      "config_id": "mp-1094136-0-22",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 44,
+      "config_id": "mp-1094136-0-21",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 45,
+      "config_id": "mp-1094136-0-20",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 46,
+      "config_id": "mp-1094136-0-19",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 47,
+      "config_id": "mp-1094136-0-18",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 48,
+      "config_id": "mp-1094136-0-17",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 49,
+      "config_id": "mp-1094136-0-16",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 50,
+      "config_id": "mp-1094136-0-15",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 51,
+      "config_id": "mp-1094136-0-14",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 52,
+      "config_id": "mp-1094136-0-13",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 53,
+      "config_id": "mp-1094136-0-12",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 54,
+      "config_id": "mp-1094136-0-11",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 55,
+      "config_id": "mp-1094136-0-10",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 56,
+      "config_id": "mp-1094136-0-9",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 57,
+      "config_id": "mp-1094136-0-8",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 58,
+      "config_id": "mp-1094136-0-7",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 59,
+      "config_id": "mp-1094136-0-6",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 60,
+      "config_id": "mp-1094136-0-5",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 61,
+      "config_id": "mp-1094136-0-2",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 62,
+      "config_id": "mp-1094136-0-1",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 63,
+      "config_id": "mp-1094136-0-0",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 64,
+      "config_id": "mp-1094136-1-28",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 65,
+      "config_id": "mp-1094136-1-25",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 66,
+      "config_id": "mp-1094136-1-24",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 67,
+      "config_id": "mp-1094136-1-23",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 68,
+      "config_id": "mp-1094136-1-13",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 69,
+      "config_id": "mp-1094136-1-12",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 70,
+      "config_id": "mp-1094136-1-11",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 71,
+      "config_id": "mp-1094136-1-10",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 72,
+      "config_id": "mp-1094136-1-5",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 73,
+      "config_id": "mp-1094136-1-4",
+      "mp_id": "mp-1094136",
+      "n_atoms": 4
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 74,
+      "config_id": "mp-1430054-0-0",
+      "mp_id": "mp-1094136",
+      "n_atoms": 2
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 75,
+      "config_id": "mp-1802081-0-0",
+      "mp_id": "mp-1094136",
+      "n_atoms": 2
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 76,
+      "config_id": "mp-906274-0-0",
+      "mp_id": "mp-23",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 77,
+      "config_id": "mp-1056594-0-0",
+      "mp_id": "mp-23",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 78,
+      "config_id": "mp-1056486-0-2",
+      "mp_id": "mp-23",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 79,
+      "config_id": "mp-1056486-0-0",
+      "mp_id": "mp-23",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 80,
+      "config_id": "mp-1056486-1-1",
+      "mp_id": "mp-23",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 81,
+      "config_id": "mp-1056486-1-0",
+      "mp_id": "mp-23",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 82,
+      "config_id": "mp-1793018-0-0",
+      "mp_id": "mp-23",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 83,
+      "config_id": "mp-1008739-0-0",
+      "mp_id": "mp-1008728",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 84,
+      "config_id": "mp-1008728-0-0",
+      "mp_id": "mp-1008728",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 85,
+      "config_id": "mp-1008728-1-2",
+      "mp_id": "mp-1008728",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 86,
+      "config_id": "mp-1008728-1-1",
+      "mp_id": "mp-1008728",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 87,
+      "config_id": "mp-1008728-1-0",
+      "mp_id": "mp-1008728",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 88,
+      "config_id": "mp-1055969-1-1",
+      "mp_id": "mp-1008728",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 89,
+      "config_id": "mp-1055969-1-0",
+      "mp_id": "mp-1008728",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 90,
+      "config_id": "mp-1424103-0-0",
+      "mp_id": "mp-1008728",
+      "n_atoms": 1
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 91,
+      "config_id": "mp-987174-0-0",
+      "mp_id": "mp-10257",
+      "n_atoms": 2
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 92,
+      "config_id": "mp-10257-0-2",
+      "mp_id": "mp-10257",
+      "n_atoms": 2
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 93,
+      "config_id": "mp-10257-1-2",
+      "mp_id": "mp-10257",
+      "n_atoms": 2
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 94,
+      "config_id": "mp-10257-1-1",
+      "mp_id": "mp-10257",
+      "n_atoms": 2
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 95,
+      "config_id": "mp-1439348-0-0",
+      "mp_id": "mp-10257",
+      "n_atoms": 2
+    },
+    {
+      "member": "MPtrj_dataset/Ni_5000.jsonl",
+      "line": 96,
+      "config_id": "mp-1871491-0-0",
+      "mp_id": "mp-1246134",
+      "n_atoms": 1
+    }
+  ],
+  "checked_utc": "2026-12-07T02:51:31Z"
+}

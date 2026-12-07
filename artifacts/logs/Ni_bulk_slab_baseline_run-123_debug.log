@@ -1,0 +1,165 @@
+2026-12-06 19:11:22.311 INFO: ===========VERIFYING SETTINGS===========
+2026-12-06 19:11:22.312 INFO: MACE version: 0.3.17
+2026-12-06 19:11:22.312 DEBUG: Configuration: Namespace(config=None, name='Ni_bulk_slab_baseline', seed=123, work_dir='.', log_dir='./logs', model_dir='.', checkpoints_dir='./checkpoints', results_dir='./results', downloads_dir='./downloads', device='cpu', default_dtype='float64', distributed=False, launcher='slurm', log_level='INFO', plot=True, plot_frequency=0, plot_interaction_e=False, error_table='PerAtomRMSE', model='MACE', r_max=5.0, radial_type='bessel', num_radial_basis=8, num_cutoff_basis=5, pair_repulsion=False, distance_transform='None', apply_cutoff=True, use_last_readout_only=False, use_embedding_readout=False, interaction='RealAgnosticResidualInteractionBlock', interaction_first='RealAgnosticResidualInteractionBlock', max_ell=3, correlation=3, use_reduced_cg=False, use_so3=False, use_agnostic_product=False, num_interactions=2, MLP_irreps='16x0e', radial_MLP='[64, 64, 64]', hidden_irreps='32x0e', edge_irreps=None, use_edge_irreps_first=False, num_channels=32, max_L=0, gate='silu', kspace_cutoff_factor=1.5, atomic_multipoles_max_l=0, atomic_multipoles_smearing_width=1.0, field_feature_max_l=0, field_feature_widths='[1.0]', field_feature_norms=None, num_recursion_steps=1, field_si=False, include_electrostatic_self_interaction=False, add_local_electron_energy=False, quadrupole_feature_corrections=False, return_electrostatic_potentials=False, field_norm_factor=0.02, fixedpoint_update_config=None, field_readout_config=None, scaling='rms_forces_scaling', avg_num_neighbors=1, compute_avg_num_neighbors=True, compute_stress=False, compute_forces=True, compute_polarizability=False, compute_atomic_dipole=False, compute_magforces=False, train_file='/content/MPtrj_dataset/Ni_train.extxyz', valid_file='/content/MPtrj_dataset/Ni_valid.extxyz', valid_fraction=0.1, test_file='/content/MPtrj_dataset/Ni_test.extxyz', test_dir=None, multi_processed_test=False, num_workers=0, pin_memory=True, atomic_numbers=None, mean=None, std=None, statistics_file=None, les_arguments=None, E0s='average', pseudolabel_replay=False, pseudolabel_replay_compute_stress=False, heads=None, multiheads_finetuning=True, foundation_head=None, weight_pt_head=1.0, real_pt_data_ratio_threshold=0.1, num_samples_pt=10000, force_mh_ft_lr=False, subselect_pt='random', filter_type_pt='none', allow_random_padding_pt=True, pt_train_file=None, pt_valid_file=None, foundation_model_elements=False, keep_isolated_atoms=False, lora=False, lora_rank=4, lora_alpha=1.0, energy_key='energy', forces_key='forces', virials_key='REF_virials', stress_key='REF_stress', dipole_key='dipole', polarizability_key='polarizability', magmom_key='REF_magmom', magforces_key='REF_magforces', head_key='head', charges_key='REF_charges', elec_temp_key='elec_temp', total_spin_key='total_spin', total_charge_key='total_charge', embedding_specs=None, skip_evaluate_heads='pt_head', loss='weighted', forces_weight=100.0, swa_forces_weight=100.0, magforces_weight=100.0, swa_magforces_weight=100.0, energy_weight=1.0, swa_energy_weight=1000.0, virials_weight=1.0, swa_virials_weight=10.0, stress_weight=1.0, swa_stress_weight=10.0, dipole_weight=1.0, swa_dipole_weight=1.0, swa_polarizability_weight=1.0, polarizability_weight=1.0, config_type_weights='{"Default":1.0}', huber_delta=0.01, optimizer='adam', beta=0.9, beta1_schedulefree=0.9, beta2_schedulefree=0.98, warmup_steps_schedulefree=0, batch_size=2, valid_batch_size=10, lr=0.01, swa_lr=0.001, weight_decay=5e-07, lr_params_factors='{"embedding_lr_factor": 1.0, "interactions_lr_factor": 1.0, "products_lr_factor": 1.0, "readouts_lr_factor": 1.0}', freeze=None, amsgrad=True, scheduler='ReduceLROnPlateau', lr_factor=0.8, scheduler_patience=50, lr_scheduler_gamma=0.9993, swa=False, start_swa=None, lbfgs=False, ema=False, ema_decay=0.99, max_num_epochs=50, patience=2048, foundation_model=None, foundation_model_kwargs='{}', foundation_model_readout=True, finetune_dipoles_polarizabilities=False, eval_interval=1, keep_checkpoints=False, save_all_checkpoints=False, restart_latest=False, save_cpu=False, clip_grad=10.0, dry_run=False, enable_cueq=False, only_cueq=False, cueq_conv_fusion=False, enable_oeq=False, wandb=False, wandb_dir=None, wandb_project='', wandb_entity='', wandb_name='', wandb_log_hypers=['num_channels', 'max_L', 'correlation', 'lr', 'swa_lr', 'weight_decay', 'batch_size', 'max_num_epochs', 'start_swa', 'energy_weight', 'forces_weight'], num_mag_radial_basis_one_body=10, m_max=None, max_m_ell=3, num_mag_radial_basis=8, use_magmom_one_body=False, train_one_body_contribution=True, data_aug_magmom=False, data_aug_magmom_mode='non-soc', key_specification=KeySpecification(info_keys={'energy': 'energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'}))
+2026-12-06 19:11:22.313 INFO: Using CPU
+2026-12-06 19:11:22.490 DEBUG: Popen(['git', 'version'], cwd=/content, stdin=None, shell=False, universal_newlines=False)
+2026-12-06 19:11:22.519 DEBUG: Popen(['git', 'version'], cwd=/content, stdin=None, shell=False, universal_newlines=False)
+2026-12-06 19:11:22.523 DEBUG: sys.platform='linux', git_executable='git'
+2026-12-06 19:11:22.525 DEBUG: Error accessing Git repository: /content
+2026-12-06 19:11:22.526 INFO: ===========LOADING INPUT DATA===========
+2026-12-06 19:11:22.526 INFO: Using heads: ['Default']
+2026-12-06 19:11:22.526 INFO: Using the key specifications to parse data:
+2026-12-06 19:11:22.527 INFO: Default: KeySpecification(info_keys={'energy': 'energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'forces', 'charges': 'REF_charges', 'magmom': 'REF_magmom', 'magforces': 'REF_magforces'})
+2026-12-06 19:11:22.527 INFO: =============    Processing head Default     ===========
+2026-12-06 19:11:22.527 DEBUG: Loading training file: /content/MPtrj_dataset/Ni_train.extxyz
+2026-12-06 19:11:22.645 WARNING: Since ASE version 3.23.0b1, using energy_key 'energy' is no longer safe when communicating between MACE and ASE. We recommend using a different key, rewriting 'energy' to 'REF_energy'. You need to use --energy_key='REF_energy' to specify the chosen key name.
+2026-12-06 19:11:22.674 WARNING: Since ASE version 3.23.0b1, using forces_key 'forces' is no longer safe when communicating between MACE and ASE. We recommend using a different key, rewriting 'forces' to 'REF_forces'. You need to use --forces_key='REF_forces' to specify the chosen key name.
+2026-12-06 19:11:22.706 INFO: Training set 1/1 [energy: 67, stress: 0, virials: 0, dipole components: 0, head: 67, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 67, charges: 0, magmom: 0, magforces: 0]
+2026-12-06 19:11:22.707 INFO: Total Training set [energy: 67, stress: 0, virials: 0, dipole components: 0, head: 67, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 67, charges: 0, magmom: 0, magforces: 0]
+2026-12-06 19:11:22.726 WARNING: Since ASE version 3.23.0b1, using energy_key 'energy' is no longer safe when communicating between MACE and ASE. We recommend using a different key, rewriting 'energy' to 'REF_energy'. You need to use --energy_key='REF_energy' to specify the chosen key name.
+2026-12-06 19:11:22.732 WARNING: Since ASE version 3.23.0b1, using forces_key 'forces' is no longer safe when communicating between MACE and ASE. We recommend using a different key, rewriting 'forces' to 'REF_forces'. You need to use --forces_key='REF_forces' to specify the chosen key name.
+2026-12-06 19:11:22.740 INFO: Validation set 1/1 [energy: 14, stress: 0, virials: 0, dipole components: 0, head: 14, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 14, charges: 0, magmom: 0, magforces: 0]
+2026-12-06 19:11:22.740 INFO: Total Validation set [energy: 14, stress: 0, virials: 0, dipole components: 0, head: 14, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 14, charges: 0, magmom: 0, magforces: 0]
+2026-12-06 19:11:22.761 WARNING: Since ASE version 3.23.0b1, using energy_key 'energy' is no longer safe when communicating between MACE and ASE. We recommend using a different key, rewriting 'energy' to 'REF_energy'. You need to use --energy_key='REF_energy' to specify the chosen key name.
+2026-12-06 19:11:22.768 WARNING: Since ASE version 3.23.0b1, using forces_key 'forces' is no longer safe when communicating between MACE and ASE. We recommend using a different key, rewriting 'forces' to 'REF_forces'. You need to use --forces_key='REF_forces' to specify the chosen key name.
+2026-12-06 19:11:22.777 INFO: Test set 1/1 [energy: 15, stress: 0, virials: 0, dipole components: 0, head: 15, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 15, charges: 0, magmom: 0, magforces: 0]
+2026-12-06 19:11:22.777 INFO: Total Test set [energy: 15, stress: 0, virials: 0, dipole components: 0, head: 15, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 15, charges: 0, magmom: 0, magforces: 0]
+2026-12-06 19:11:22.778 INFO: Total number of configurations: train=67, valid=14, tests=[Default_Default: 15],
+2026-12-06 19:11:22.778 INFO: Atomic Numbers used: [np.int64(28)]
+2026-12-06 19:11:22.779 INFO: Isolated Atomic Energies (E0s) not in training file, using command line argument
+2026-12-06 19:11:22.779 INFO: Computing average Atomic Energies using least squares regression
+2026-12-06 19:11:22.780 INFO: Atomic Energies used (z: eV) for head Default: {28: -4.977412748626974}
+2026-12-06 19:11:22.780 INFO: Processing datasets for head 'Default'
+2026-12-06 19:11:22.970 DEBUG: Successfully loaded dataset from ASE files: ['/content/MPtrj_dataset/Ni_train.extxyz']
+2026-12-06 19:11:22.971 INFO: Combining 1 list datasets for head 'Default'
+2026-12-06 19:11:23.021 DEBUG: Successfully loaded validation dataset from ASE files: ['/content/MPtrj_dataset/Ni_valid.extxyz']
+2026-12-06 19:11:23.021 INFO: Combining 1 list datasets for head 'Default_valid'
+2026-12-06 19:11:23.021 INFO: Combined validation datasets for Default
+2026-12-06 19:11:23.021 INFO: Head 'Default' training dataset size: 67
+2026-12-06 19:11:23.023 INFO: Computing average number of neighbors
+2026-12-06 19:11:23.215 INFO: Average number of neighbors: 30.31336405529954
+2026-12-06 19:11:23.215 INFO: During training the following quantities will be reported: energy, forces
+2026-12-06 19:11:23.215 INFO: ===========MODEL DETAILS===========
+2026-12-06 19:11:23.402 INFO: Building model
+2026-12-06 19:11:23.402 INFO: Message passing with 32 channels and max_L=0 (32x0e)
+2026-12-06 19:11:23.403 INFO: 2 layers, each with correlation order: 3 (body order: 4) and spherical harmonics up to: l=3
+2026-12-06 19:11:23.403 INFO: 8 radial and 5 basis functions
+2026-12-06 19:11:23.403 INFO: Radial cutoff: 5.0 A (total receptive field for each atom: 10.0 A)
+2026-12-06 19:11:23.403 INFO: Distance transform for radial basis functions: None
+2026-12-06 19:11:23.403 INFO: Hidden irreps: 32x0e
+2026-12-06 19:11:23.406 WARNING: MACE v1.0 removes the silent rewrite of an unsupported --interaction_first to RealAgnosticInteractionBlock (--interaction_first RealAgnosticResidualInteractionBlock is being replaced by RealAgnosticInteractionBlock for --model MACE): a config value the tool overwrites without a word is worse than a rejected one: the run trains a different architecture than the user asked for and nothing says so. v1 fails the combination in config validation. See the MACE v1.0 migration guide.
+2026-12-06 19:11:27.300 INFO: ===========OPTIMIZER INFORMATION===========
+2026-12-06 19:11:27.300 INFO: Using ADAM as parameter optimizer
+2026-12-06 19:11:27.301 INFO: Batch size: 2
+2026-12-06 19:11:27.301 INFO: Number of gradient updates: 1675
+2026-12-06 19:11:27.301 INFO: Learning rate: 0.01, weight decay: 5e-07
+2026-12-06 19:11:27.301 INFO: WeightedEnergyForcesLoss(energy_weight=1.000, forces_weight=100.000)
+2026-12-06 19:11:27.304 INFO: === Layer's learning rates ===
+2026-12-06 19:11:27.305 INFO: Param group 0: lr = 0.01
+2026-12-06 19:11:27.305 INFO: Param group 1: lr = 0.01
+2026-12-06 19:11:27.305 INFO: Param group 2: lr = 0.01
+2026-12-06 19:11:27.306 INFO: Param group 3: lr = 0.01
+2026-12-06 19:11:27.306 INFO: Param group 4: lr = 0.01
+2026-12-06 19:11:27.306 INFO: Using gradient clipping with tolerance=10.000
+2026-12-06 19:11:27.306 INFO: 
+2026-12-06 19:11:27.307 INFO: ===========TRAINING===========
+2026-12-06 19:11:27.307 INFO: Started training, reporting errors on validation set
+2026-12-06 19:11:27.307 INFO: Loss metrics on validation set
+2026-12-06 19:11:29.311 INFO: Initial: head: Default, loss=0.37962505, RMSE_E_per_atom=  384.73 meV, RMSE_F=  189.57 meV / A
+2026-12-06 19:11:35.422 INFO: Epoch 0: head: Default, loss=0.18282447, RMSE_E_per_atom=  339.70 meV, RMSE_F=  120.12 meV / A
+2026-12-06 19:11:35.424 DEBUG: Saving checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-0.pt
+2026-12-06 19:11:41.315 INFO: Epoch 1: head: Default, loss=0.12430878, RMSE_E_per_atom=  514.71 meV, RMSE_F=   87.77 meV / A
+2026-12-06 19:11:41.317 DEBUG: Deleting old checkpoint file: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-0.pt
+2026-12-06 19:11:41.318 DEBUG: Saving checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-1.pt
+2026-12-06 19:11:46.934 INFO: Epoch 2: head: Default, loss=0.23325227, RMSE_E_per_atom=  438.10 meV, RMSE_F=  120.67 meV / A
+2026-12-06 19:11:52.521 INFO: Epoch 3: head: Default, loss=0.20034947, RMSE_E_per_atom=  742.96 meV, RMSE_F=   98.16 meV / A
+2026-12-06 19:11:58.058 INFO: Epoch 4: head: Default, loss=0.10343149, RMSE_E_per_atom=  368.97 meV, RMSE_F=   84.31 meV / A
+2026-12-06 19:11:58.060 DEBUG: Deleting old checkpoint file: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-1.pt
+2026-12-06 19:11:58.061 DEBUG: Saving checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-4.pt
+2026-12-06 19:12:03.758 INFO: Epoch 5: head: Default, loss=0.08246595, RMSE_E_per_atom=  456.99 meV, RMSE_F=   64.93 meV / A
+2026-12-06 19:12:03.760 DEBUG: Deleting old checkpoint file: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-4.pt
+2026-12-06 19:12:03.762 DEBUG: Saving checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-5.pt
+2026-12-06 19:12:09.387 INFO: Epoch 6: head: Default, loss=0.33296020, RMSE_E_per_atom=  529.05 meV, RMSE_F=  142.44 meV / A
+2026-12-06 19:12:14.957 INFO: Epoch 7: head: Default, loss=0.07834616, RMSE_E_per_atom=  532.62 meV, RMSE_F=   50.26 meV / A
+2026-12-06 19:12:14.960 DEBUG: Deleting old checkpoint file: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-5.pt
+2026-12-06 19:12:14.961 DEBUG: Saving checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-7.pt
+2026-12-06 19:12:20.752 INFO: Epoch 8: head: Default, loss=0.09874965, RMSE_E_per_atom=  449.08 meV, RMSE_F=   77.28 meV / A
+2026-12-06 19:12:26.442 INFO: Epoch 9: head: Default, loss=0.14576984, RMSE_E_per_atom=  441.82 meV, RMSE_F=  100.77 meV / A
+2026-12-06 19:12:32.088 INFO: Epoch 10: head: Default, loss=0.10730054, RMSE_E_per_atom=  339.15 meV, RMSE_F=   92.91 meV / A
+2026-12-06 19:12:37.640 INFO: Epoch 11: head: Default, loss=0.09112773, RMSE_E_per_atom=  373.76 meV, RMSE_F=   77.09 meV / A
+2026-12-06 19:12:43.179 INFO: Epoch 12: head: Default, loss=0.13281338, RMSE_E_per_atom=  340.47 meV, RMSE_F=   91.82 meV / A
+2026-12-06 19:12:48.743 INFO: Epoch 13: head: Default, loss=0.11929047, RMSE_E_per_atom=  368.54 meV, RMSE_F=   82.59 meV / A
+2026-12-06 19:12:54.303 INFO: Epoch 14: head: Default, loss=0.10530656, RMSE_E_per_atom=  448.41 meV, RMSE_F=   70.09 meV / A
+2026-12-06 19:12:59.893 INFO: Epoch 15: head: Default, loss=0.12892228, RMSE_E_per_atom=  338.12 meV, RMSE_F=   90.64 meV / A
+2026-12-06 19:13:05.822 INFO: Epoch 16: head: Default, loss=0.14139906, RMSE_E_per_atom=  462.22 meV, RMSE_F=   86.57 meV / A
+2026-12-06 19:13:12.579 INFO: Epoch 17: head: Default, loss=0.12809253, RMSE_E_per_atom=  422.46 meV, RMSE_F=   85.82 meV / A
+2026-12-06 19:13:19.267 INFO: Epoch 18: head: Default, loss=0.11291572, RMSE_E_per_atom=  259.90 meV, RMSE_F=   95.95 meV / A
+2026-12-06 19:13:26.282 INFO: Epoch 19: head: Default, loss=0.08919829, RMSE_E_per_atom=  254.63 meV, RMSE_F=   82.98 meV / A
+2026-12-06 19:13:33.522 INFO: Epoch 20: head: Default, loss=0.05727993, RMSE_E_per_atom=  276.36 meV, RMSE_F=   58.50 meV / A
+2026-12-06 19:13:33.527 DEBUG: Deleting old checkpoint file: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-7.pt
+2026-12-06 19:13:33.528 DEBUG: Saving checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-20.pt
+2026-12-06 19:13:40.802 INFO: Epoch 21: head: Default, loss=0.05560421, RMSE_E_per_atom=  283.67 meV, RMSE_F=   60.28 meV / A
+2026-12-06 19:13:40.807 DEBUG: Deleting old checkpoint file: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-20.pt
+2026-12-06 19:13:40.808 DEBUG: Saving checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-21.pt
+2026-12-06 19:13:48.804 INFO: Epoch 22: head: Default, loss=0.13620769, RMSE_E_per_atom=  415.96 meV, RMSE_F=   87.00 meV / A
+2026-12-06 19:13:56.266 INFO: Epoch 23: head: Default, loss=0.07464670, RMSE_E_per_atom=  303.04 meV, RMSE_F=   66.99 meV / A
+2026-12-06 19:14:03.308 INFO: Epoch 24: head: Default, loss=0.08353106, RMSE_E_per_atom=  324.74 meV, RMSE_F=   70.88 meV / A
+2026-12-06 19:14:09.651 INFO: Epoch 25: head: Default, loss=0.15108702, RMSE_E_per_atom=  289.07 meV, RMSE_F=  106.86 meV / A
+2026-12-06 19:14:16.594 INFO: Epoch 26: head: Default, loss=0.10303387, RMSE_E_per_atom=  386.07 meV, RMSE_F=   79.08 meV / A
+2026-12-06 19:14:22.836 INFO: Epoch 27: head: Default, loss=0.15627458, RMSE_E_per_atom=  326.19 meV, RMSE_F=   98.58 meV / A
+2026-12-06 19:14:30.144 INFO: Epoch 28: head: Default, loss=0.17919198, RMSE_E_per_atom=  342.10 meV, RMSE_F=  107.57 meV / A
+2026-12-06 19:14:37.372 INFO: Epoch 29: head: Default, loss=0.11703098, RMSE_E_per_atom=  304.97 meV, RMSE_F=   97.08 meV / A
+2026-12-06 19:14:44.664 INFO: Epoch 30: head: Default, loss=0.09548668, RMSE_E_per_atom=  447.06 meV, RMSE_F=   68.30 meV / A
+2026-12-06 19:14:51.850 INFO: Epoch 31: head: Default, loss=0.13936059, RMSE_E_per_atom=  425.24 meV, RMSE_F=   83.46 meV / A
+2026-12-06 19:14:59.470 INFO: Epoch 32: head: Default, loss=0.12873863, RMSE_E_per_atom=  312.54 meV, RMSE_F=   89.66 meV / A
+2026-12-06 19:15:06.290 INFO: Epoch 33: head: Default, loss=0.05383945, RMSE_E_per_atom=  301.61 meV, RMSE_F=   57.60 meV / A
+2026-12-06 19:15:06.292 DEBUG: Deleting old checkpoint file: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-21.pt
+2026-12-06 19:15:06.293 DEBUG: Saving checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-33.pt
+2026-12-06 19:15:12.241 INFO: Epoch 34: head: Default, loss=0.12143370, RMSE_E_per_atom=  253.96 meV, RMSE_F=  101.55 meV / A
+2026-12-06 19:15:18.502 INFO: Epoch 35: head: Default, loss=0.08597214, RMSE_E_per_atom=  353.54 meV, RMSE_F=   78.03 meV / A
+2026-12-06 19:15:24.531 INFO: Epoch 36: head: Default, loss=0.07961719, RMSE_E_per_atom=  341.46 meV, RMSE_F=   65.98 meV / A
+2026-12-06 19:15:30.637 INFO: Epoch 37: head: Default, loss=0.22332020, RMSE_E_per_atom=  455.37 meV, RMSE_F=  121.03 meV / A
+2026-12-06 19:15:36.939 INFO: Epoch 38: head: Default, loss=0.17756127, RMSE_E_per_atom=  260.52 meV, RMSE_F=  128.04 meV / A
+2026-12-06 19:15:42.631 INFO: Epoch 39: head: Default, loss=0.07142565, RMSE_E_per_atom=  313.43 meV, RMSE_F=   66.09 meV / A
+2026-12-06 19:15:48.365 INFO: Epoch 40: head: Default, loss=0.08621034, RMSE_E_per_atom=  401.56 meV, RMSE_F=   61.01 meV / A
+2026-12-06 19:15:54.125 INFO: Epoch 41: head: Default, loss=0.10757826, RMSE_E_per_atom=  267.28 meV, RMSE_F=   87.17 meV / A
+2026-12-06 19:15:59.939 INFO: Epoch 42: head: Default, loss=0.05987649, RMSE_E_per_atom=  308.34 meV, RMSE_F=   59.52 meV / A
+2026-12-06 19:16:05.929 INFO: Epoch 43: head: Default, loss=0.10958203, RMSE_E_per_atom=  289.06 meV, RMSE_F=   91.35 meV / A
+2026-12-06 19:16:11.622 INFO: Epoch 44: head: Default, loss=0.05173957, RMSE_E_per_atom=  257.80 meV, RMSE_F=   57.37 meV / A
+2026-12-06 19:16:11.624 DEBUG: Deleting old checkpoint file: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-33.pt
+2026-12-06 19:16:11.626 DEBUG: Saving checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-44.pt
+2026-12-06 19:16:17.473 INFO: Epoch 45: head: Default, loss=0.07672107, RMSE_E_per_atom=  357.53 meV, RMSE_F=   59.48 meV / A
+2026-12-06 19:16:23.412 INFO: Epoch 46: head: Default, loss=0.14813770, RMSE_E_per_atom=  268.93 meV, RMSE_F=  102.86 meV / A
+2026-12-06 19:16:29.314 INFO: Epoch 47: head: Default, loss=0.07768988, RMSE_E_per_atom=  307.07 meV, RMSE_F=   76.68 meV / A
+2026-12-06 19:16:35.062 INFO: Epoch 48: head: Default, loss=0.08574396, RMSE_E_per_atom=  304.84 meV, RMSE_F=   81.16 meV / A
+2026-12-06 19:16:40.765 INFO: Epoch 49: head: Default, loss=0.16982657, RMSE_E_per_atom=  271.39 meV, RMSE_F=  101.51 meV / A
+2026-12-06 19:16:40.765 INFO: Training complete
+2026-12-06 19:16:40.766 INFO: 
+2026-12-06 19:16:40.766 INFO: ===========RESULTS===========
+2026-12-06 19:16:40.800 INFO: Loading checkpoint: ./checkpoints/Ni_bulk_slab_baseline_run-123_epoch-44.pt
+2026-12-06 19:16:40.849 INFO: Loaded Stage one model from epoch 44 for evaluation
+2026-12-06 19:16:40.850 INFO: Saving model to checkpoints/Ni_bulk_slab_baseline_run-123.model
+2026-12-06 19:16:41.387 WARNING: MACE v1.0 removes the _compiled.model / _stagetwo_compiled.model side artifacts: a deliberate, recorded removal: v1 checkpoints are neutral-format only and deployment artifacts come solely from the v1 export command. See the MACE v1.0 migration guide.
+2026-12-06 19:16:41.387 INFO: Compiling model, saving metadata to Ni_bulk_slab_baseline_compiled.model
+2026-12-06 19:16:43.533 INFO: Computing metrics for training, validation, and test sets
+2026-12-06 19:16:43.534 INFO: Skipping evaluation for heads: ['pt_head']
+2026-12-06 19:16:43.535 INFO: Evaluating train_Default ...
+2026-12-06 19:16:45.754 INFO: Evaluating valid_Default ...
+2026-12-06 19:16:46.092 INFO: Error-table on TRAIN and VALID:
++---------------+---------------------+------------------+-------------------+
+|  config_type  | RMSE E / meV / atom | RMSE F / meV / A | relative F RMSE % |
++---------------+---------------------+------------------+-------------------+
+| train_Default |          287.5      |         86.5     |         24.50     |
+| valid_Default |          257.8      |         57.4     |         29.88     |
++---------------+---------------------+------------------+-------------------+
+2026-12-06 19:16:46.094 INFO: Evaluating Default_Default_Default ...
+2026-12-06 19:16:46.375 INFO: Error-table on TEST:
++-------------------------+---------------------+------------------+-------------------+
+|       config_type       | RMSE E / meV / atom | RMSE F / meV / A | relative F RMSE % |
++-------------------------+---------------------+------------------+-------------------+
+| Default_Default_Default |          276.7      |         80.1     |          9.20     |
++-------------------------+---------------------+------------------+-------------------+
+2026-12-06 19:16:46.376 DEBUG: Running inference on train_Default dataset
+2026-12-06 19:16:48.655 DEBUG: Running inference on valid_Default dataset
+2026-12-06 19:16:48.934 DEBUG: Running inference on Default_Default_Default dataset
+2026-12-06 19:16:55.483 INFO: Done

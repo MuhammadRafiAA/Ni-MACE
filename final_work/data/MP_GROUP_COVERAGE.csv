@@ -1,0 +1,7 @@
+mp_id,splits,n_configurations,domains,atom_counts,force_fmax_min,force_fmax_max
+mp-1008728,main,8,bulk,1,0.0,0.0
+mp-1014111,main,36,slab,"2,4",0.0,0.0
+mp-10257,main,5,bulk,2,0.0,0.0
+mp-1094136,main,39,slab,"2,4",0.0,0.0
+mp-1246134,main,1,bulk,1,0.0,0.0
+mp-23,main,7,bulk,1,0.0,0.0

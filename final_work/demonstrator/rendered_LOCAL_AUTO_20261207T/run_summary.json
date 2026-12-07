@@ -1,0 +1,13 @@
+{
+  "model": "C:\\Users\\Asus\\Documents\\Default Project\\final_work\\training\\LOCAL_AUTO_20261207T\\checkpoints\\Ni_local_auto_20261207T_run-123.model",
+  "evaluated_configurations": 43,
+  "historical_test_configurations": 36,
+  "validation_configurations": 7,
+  "visualizations": [
+    "C:\\Users\\Asus\\Documents\\Default Project\\final_work\\demonstrator\\rendered_LOCAL_AUTO_20261207T\\force_comparison_mp-1014111-0-13.html",
+    "C:\\Users\\Asus\\Documents\\Default Project\\final_work\\demonstrator\\rendered_LOCAL_AUTO_20261207T\\force_comparison_mp-1014111-1-16.html",
+    "C:\\Users\\Asus\\Documents\\Default Project\\final_work\\demonstrator\\rendered_LOCAL_AUTO_20261207T\\force_comparison_mp-906274-0-0.html"
+  ],
+  "vector_scale_A_per_eV_A": 0.18,
+  "selection_policy": "fixed first/middle representatives; no metric-based selection; historical test comparison-only"
+}
